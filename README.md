@@ -1,4 +1,4 @@
-# 🚀 GeM Consultancy Website
+# 🚀 DocConsultancy Website
 
 A professional web platform designed to provide **end-to-end consultancy services** for buyers and sellers on the Government e-Marketplace (GeM).  
 It helps businesses, startups, institutions, and government entities simplify procurement processes with ease.
